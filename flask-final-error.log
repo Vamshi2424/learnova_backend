@@ -1,0 +1,38 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5001
+Press CTRL+C to quit
+127.0.0.1 - - [20/Sep/2026 13:51:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/courses HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/courses HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/courses/1 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/student/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/teacher/dashboard HTTP/1.1" 403 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/quizzes/1 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "POST /api/quizzes/1/submit HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/assignments HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:21] "GET /api/student/results HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "GET /api/teacher/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "GET /api/teacher/performance HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "GET /api/admin/courses HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "GET /api/admin/enrollments HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:54:22] "POST /api/ai/ask HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/courses HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/courses HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/courses/1 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/teacher/dashboard HTTP/1.1" 403 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/quizzes/1 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "POST /api/quizzes/1/submit HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/assignments HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/student/results HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:52] "GET /api/teacher/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:53] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:53] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [20/Sep/2026 13:55:53] "POST /api/ai/ask HTTP/1.1" 200 -
