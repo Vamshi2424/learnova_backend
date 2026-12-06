@@ -22,6 +22,8 @@ def required_secret(name, local_value):
 def database_uri():
     configured = os.getenv('DATABASE_URL', '').strip()
     if configured:
+        if configured.startswith('postgres://'):
+            return configured.replace('postgres://', 'postgresql://', 1)
         if configured.startswith('mysql://'):
             return configured.replace('mysql://', 'mysql+pymysql://', 1)
         if configured.startswith('sqlite:///'):
