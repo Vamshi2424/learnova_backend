@@ -1,4 +1,5 @@
-# Learnova — Student Learning Management System
+# AI-Powered Student Learning Platform with Intelligent Chatbot Assistance
+
 
 A modern, responsive full-stack LMS built with React, Vite, Flask, SQLAlchemy, MySQL (with SQLite development fallback), JWT authentication, and role-based access control.
 
