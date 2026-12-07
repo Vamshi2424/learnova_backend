@@ -326,3 +326,9 @@ npm run build
 - Add an LLM implementation beside `backend/app/services/ai_service.py` and select it using `AI_PROVIDER`.
 - Add refresh tokens, rate limiting, stricter CORS, and production WSGI serving before deployment.
 - Add automated pytest and React testing-library suites as the next quality layer.
+
+## Frontend Repository
+link: https://github.com/Vamshi2424/learnova_ui.git
+
+## Demo video
+link: https://lnkd.in/p/dcKHsJ24
